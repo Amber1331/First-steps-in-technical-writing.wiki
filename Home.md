@@ -11,13 +11,19 @@ Here is my text.
 
 ## Heading 2
 # Table of Contents
-1.	[My Topic Title](#My-Topic-Title)
-2.	[My topic subtitle](#my-topic-subtitle)
-3.	[Znajdź w Google](#www.google.com)
+1.	[My Topic Title](#Heading-1)
+2.	[My topic subtitle](#this-is-the-long-title)
+3.	[Znajdź w Google](#https://www.google.pl/)
 
-### Heading 3
+### This is the long title
 
 Welcome to the First-steps-in-technical-writing wiki!
+
+<div align=”left”>
+                         <a href=”(https://www.youtube.com/watch?v=QCjiBGK2PCA&t=457s”> 
+                                                          <img src=”…” style=”width:100%;”>
+                               </a>
+</div>
 
 [alcia3105@gmail.com](mailto: alcia3105@gmail.com)
 
