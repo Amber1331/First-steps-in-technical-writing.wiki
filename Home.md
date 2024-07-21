@@ -6,7 +6,7 @@ Here is my text.
 ---| --- |---
 |col1 text | col2 text | Col3 text |
 
-
+![Tech Woman](https://github.com/user-attachments/assets/ed9bcbbf-f87f-4259-a74b-e83a151b11c9)
 
 
 ## Heading 2
@@ -14,3 +14,6 @@ Here is my text.
 ### Heading 3
 
 Welcome to the First-steps-in-technical-writing wiki!
+
+alcia3105@gmail.com
+
