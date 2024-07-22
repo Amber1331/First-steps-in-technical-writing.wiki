@@ -21,7 +21,7 @@ Welcome to the First-steps-in-technical-writing wiki!
 
 <div align=”left”>
                          <a href=”(https://www.youtube.com/watch?v=QCjiBGK2PCA&t=457s”> 
-                                                          <img src=”…” style=”width:100%;”>
+                                                          <img src=”[…](https://www.youtube.com/watch?v=QCjiBGK2PCA&t=457s)” style=”width:100%;”>
                                </a>
 </div>
 
